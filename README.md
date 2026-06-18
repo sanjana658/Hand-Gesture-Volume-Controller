@@ -70,26 +70,3 @@ python hand_tracking.py
 * Move thumb and index finger closer → Decrease volume
 * Move thumb and index finger apart → Increase volume
 * Press Q to quit the application
-
-## Future Enhancements
-
-* Gesture-based media controls
-* Air Mouse functionality
-* Brightness control using hand gestures
-* Multi-hand support
-* Custom gesture recognition
-
-## Learning Outcomes
-
-This project demonstrates:
-
-* Computer Vision
-* Hand Landmark Detection
-* Real-Time Video Processing
-* Human Computer Interaction (HCI)
-* System Automation using Python
-
-## Author
-
-Sanjana Thanabalan
-Artificial Intelligence & Data Science Student
